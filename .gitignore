@@ -1,0 +1,8 @@
+# Strictly block raw patient-level ADNI / EPAD data (DUA compliance)
+data/
+*ADNI*.csv
+*UPENN*.csv
+*v_imi_epadlcs*.csv
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
